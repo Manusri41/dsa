@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Manusri41/dsa/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Manusri41/dsa/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Manusri41/dsa/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Manusri41/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Manusri41/dsa/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/Manusri41/dsa/tree/master/0856-score-of-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Manusri41/dsa/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Manusri41/dsa/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Manusri41/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/Manusri41/dsa/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Manusri41/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Combinatorics
 |  |
 | ------- |
